@@ -127,7 +127,16 @@
 
 
 
-# 📊 GitHub Stats:
+
+
+<!-- GITHUB STATS -->
+<h2 align="center">GITHUB STATS</h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:7C3AED&height=2&section=header" width="100%" />
+</p>
+
+<br/>
 
 <table>
   <tr>
@@ -144,4 +153,6 @@
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=codebyrasheed&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most Used Languages" />
 </p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:2563EB&height=2&section=footer" width="100%" />
+</p>
